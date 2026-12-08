@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:252525,100:000000&height=220&section=header&text=NIKSITH&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20PROBLEM%20SOLVER&descSize=14&descAlignY=58&descColor=AAAAAA" width="100%"/>
 
@@ -51,17 +52,21 @@ SQL | NoSQL
 
 <div align="center">
 
-<a href="https://github.com/Niksith/YoruMori">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Niksith&repo=YoruMori&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" />
+<a href="https://github.com/Niksith/expense-tracker">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Niksith&repo=expense-tracker&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" />
 </a>
 
 </div>
 
-### YoruMori
+### ExpenseFlow — Personal Expense Tracker
 
-A cozy anime night-forest Vencord theme featuring atmospheric backgrounds, glassmorphism and lavender neon aesthetics.
+A modern, responsive expense management application built with React and Vite.
 
-**Focus:** CSS · UI Customization · Discord Theming
+**Features:** Expense Management · Budget Tracking · CSV Export · Interactive Analytics · Light/Dark Themes
+
+**Tech Stack:** React · JavaScript · Vite · CSS3 · Recharts · Local Storage
+
+[Explore Repository](https://github.com/Niksith/expense-tracker)
 
 ---
 
